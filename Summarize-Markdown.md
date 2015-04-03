@@ -24,10 +24,11 @@ Output
     #SUMMAY 
     #MY DOCUMENT TITLE
 
-    - MY DOCUMENT SECTION   
-      - MY DOCUMENT SUBSECTION 1   
-      - MY DOCUMENT SUBSECTION   
-        - MY DOCUMENT SUBSUBSECTION 1   
+    - [MY DOCUMENT SECTION](#id-for-document-section)   
+      - [MY DOCUMENT SUBSECTION 1](#id-for-document-subsection1)   
+      - [MY DOCUMENT SUBSECTION](#id-for-document-subsection2)      
+        - [MY DOCUMENT SUBSUBSECTION 1](#id-for-document-subsubsection1)      
+ 
 
     <div id="id-for-document-section"/>
     #MY DOCUMENT SECTION
@@ -42,13 +43,10 @@ The will be display in this way:
 
 #SUMMAY 
 
-- [MY DOCUMENT SECTION](#id-for-document-tile)   
-  - MY DOCUMENT SUBSECTION 1   
-  - MY DOCUMENT SUBSECTION   
-    - MY DOCUMENT SUBSUBSECTION 1   
-
-<div id="id-for-document-tile"/>
-#MY DOCUMENT TITLE
+- [MY DOCUMENT SECTION](#id-for-document-section)   
+  - [MY DOCUMENT SUBSECTION 1](#id-for-document-subsection1)   
+  - [MY DOCUMENT SUBSECTION](#id-for-document-subsection2)      
+    - [MY DOCUMENT SUBSUBSECTION 1](#id-for-document-subsubsection1)      
 
 <div id="id-for-document-section"/>
 #MY DOCUMENT SECTION
