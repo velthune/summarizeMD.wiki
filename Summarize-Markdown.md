@@ -41,7 +41,7 @@ Output
 
 The will be display in this way:
 
-#SUMMAY 
+#SUMMARY 
 
 - [MY DOCUMENT SECTION](#id-for-document-section)   
   - [MY DOCUMENT SUBSECTION 1](#id-for-document-subsection1)   
