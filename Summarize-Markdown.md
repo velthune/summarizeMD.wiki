@@ -26,7 +26,7 @@ Output
 
     - [MY DOCUMENT SECTION](#id-for-document-section)   
       - [MY DOCUMENT SUBSECTION 1](#id-for-document-subsection1)   
-      - [MY DOCUMENT SUBSECTION](#id-for-document-subsection2)      
+      - [MY DOCUMENT SUBSECTION 2](#id-for-document-subsection2)      
         - [MY DOCUMENT SUBSUBSECTION 1](#id-for-document-subsubsection1)      
  
 
@@ -45,7 +45,7 @@ The will be display in this way:
 
 - [MY DOCUMENT SECTION](#id-for-document-section)   
   - [MY DOCUMENT SUBSECTION 1](#id-for-document-subsection1)   
-  - [MY DOCUMENT SUBSECTION](#id-for-document-subsection2)      
+  - [MY DOCUMENT SUBSECTION 2](#id-for-document-subsection2)      
     - [MY DOCUMENT SUBSUBSECTION 1](#id-for-document-subsubsection1)      
 
 <div id="id-for-document-section"/>
