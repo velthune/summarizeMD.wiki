@@ -45,3 +45,24 @@ Output
     ###MY DOCUMENT SUBSUBSECTION 1
 
 The will be display in this way:
+
+#SUMMAY 
+#MY DOCUMENT TITLE
+
+#MY DOCUMENT SECTION
+##MY DOCUMENT SUBSECTION 1
+##MY DOCUMENT SUBSECTION 2
+###MY DOCUMENT SUBSUBSECTION 1
+
+
+<div id="id-for-document-tile"/>
+#MY DOCUMENT TITLE
+
+<div id="id-for-document-section"/>
+#MY DOCUMENT SECTION
+<div id="id-for-document-subsection1"/>
+##MY DOCUMENT SUBSECTION 1
+<div id="id-for-document-subsection2"/>
+##MY DOCUMENT SUBSECTION 2
+<div id="id-for-document-subsubsection1"/>
+###MY DOCUMENT SUBSUBSECTION 1
