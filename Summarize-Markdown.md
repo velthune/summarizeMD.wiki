@@ -21,7 +21,7 @@ Input
 
 Output
 
-    #SUMMAY 
+    #SUMMARY 
     #MY DOCUMENT TITLE
 
     - [MY DOCUMENT SECTION](#id-for-document-section)   
