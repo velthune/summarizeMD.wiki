@@ -14,8 +14,6 @@ Example:
 
 Input
 
-    #MY DOCUMENT TITLE
-
     #MY DOCUMENT SECTION
     ##MY DOCUMENT SUBSECTION 1
     ##MY DOCUMENT SUBSECTION 2
@@ -31,10 +29,6 @@ Output
     ##MY DOCUMENT SUBSECTION 2
     ###MY DOCUMENT SUBSUBSECTION 1
 
-
-    <div id="id-for-document-tile"/>
-    #MY DOCUMENT TITLE
-
     <div id="id-for-document-section"/>
     #MY DOCUMENT SECTION
     <div id="id-for-document-subsection1"/>
@@ -47,12 +41,11 @@ Output
 The will be display in this way:
 
 #SUMMAY 
-- #MY DOCUMENT TITLE
 
-- #MY DOCUMENT SECTION
-    - ##MY DOCUMENT SUBSECTION 1
-    - ##MY DOCUMENT SUBSECTION 2
-        - ###MY DOCUMENT SUBSUBSECTION 1
+- #MY DOCUMENT SECTION   
+  - ##MY DOCUMENT SUBSECTION 1   
+  - ##MY DOCUMENT SUBSECTION   
+    - ###MY DOCUMENT SUBSUBSECTION 1   
 
 
 <div id="id-for-document-tile"/>
